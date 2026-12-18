@@ -1,6 +1,8 @@
 # NIGHT FREIGHT — Duel of the Last Conductor
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--card--game-blue)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/dftaufiq/night-freight/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/dftaufiq/night-freight/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![play](https://img.shields.io/badge/play-in%20browser-orange)](#play)
 
