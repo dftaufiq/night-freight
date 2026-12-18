@@ -1,0 +1,65 @@
+/* table.css — the duel table: locomotive hero, intent panel, 3 tracks, hand */
+.table{position:absolute;inset:0;padding:1.2% 1.6%;display:flex;flex-direction:column}
+.topbar{display:flex;gap:14px;align-items:stretch;height:23%}
+.loco{width:34%;position:relative}
+.loco svg{width:100%;height:100%;filter:drop-shadow(0 8px 8px rgba(33,29,22,.35))}
+.loco .steamcloud{animation:puff 2.2s ease-in-out infinite alternate;transform-origin:center}
+@keyframes puff{from{transform:translateY(0) scale(1)}to{transform:translateY(-7px) scale(1.12)}}
+.panel{background:rgba(255,246,220,.94);border:4px solid var(--ink);border-radius:16px;box-shadow:var(--shadow)}
+.rivalbox{width:24%;padding:10px 14px;display:flex;gap:12px;align-items:center}
+.portrait{width:74px;height:92px;flex:none}
+.rivalbox h2{font-family:var(--display);font-size:clamp(17px,1.9vw,27px);line-height:1.02}
+.rivalbox .trait{font-size:clamp(10px,1vw,14px);font-weight:700;color:var(--teal2)}
+.schedule{margin-left:auto;text-align:center}
+.schedule b{font-family:var(--display);font-size:clamp(40px,4.6vw,66px);line-height:.9;color:var(--brick)}
+.schedule span{display:block;font-size:11px;font-weight:900;letter-spacing:2px}
+.schedule.you b{color:var(--teal)}
+.intent{flex:1;background:linear-gradient(180deg,#176f66,var(--teal2));color:#fff6dc;padding:9px 16px;
+  display:flex;align-items:center;gap:16px}
+.intent .kicker{color:#ffd968;font-size:13px}
+.intent h3{font-family:var(--display);font-size:clamp(19px,2.3vw,33px);line-height:1.05}
+.intent p{font-weight:700;font-size:clamp(11px,1.1vw,15px)}
+.intent .power{margin-left:auto;text-align:center;background:var(--brick);border:4px solid #fff6dc;
+  border-radius:14px;padding:4px 16px}
+.intent .power b{font-family:var(--display);font-size:clamp(34px,3.8vw,54px);line-height:1}
+.intent .power span{display:block;font-size:10px;font-weight:900;letter-spacing:2px}
+.tracks{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2.2%;padding:.6% 0}
+.track{position:relative;display:flex;align-items:center;gap:12px;height:29%;cursor:pointer;
+  border:4px solid var(--ink);border-radius:14px;padding:6px 14px 6px 12px;
+  background:linear-gradient(180deg,rgba(255,246,220,.88),rgba(232,207,151,.88));box-shadow:0 5px 0 rgba(33,29,22,.55)}
+.track::after{content:"";position:absolute;left:150px;right:14px;bottom:13px;height:8px;border-radius:4px;
+  background:repeating-linear-gradient(90deg,var(--ink) 0 26px,transparent 26px 44px);opacity:.55}
+.track:hover{filter:brightness(1.05)}
+.track.armed{box-shadow:0 0 0 5px var(--mustard),0 5px 0 rgba(33,29,22,.55)}
+.track .demand{width:128px;flex:none;text-align:center}
+.track .demand b{font-family:var(--display);font-size:clamp(16px,1.8vw,25px);display:block}
+.track .demand span{font-weight:900;font-size:clamp(10px,1vw,13px);letter-spacing:1px}
+.track .stack{display:flex;gap:8px;align-items:center;min-height:78px}
+.track .empty{font-weight:900;letter-spacing:2px;opacity:.45;font-size:14px}
+.track .ghost{width:52px;height:74px;border:3px dashed rgba(33,29,22,.35);border-radius:9px;
+  background:rgba(255,246,220,.35);flex:none}
+.track .consist{margin-left:auto;text-align:center;background:var(--ink);color:var(--cream);
+  border-radius:10px;padding:2px 12px;flex:none}
+.track .consist b{font-family:var(--display);font-size:26px;line-height:1;display:block}
+.track .consist span{font-size:9px;font-weight:900;letter-spacing:2px}
+.track .combo{margin-left:6px;text-align:right;font-weight:900;font-size:clamp(11px,1.15vw,16px);
+  color:var(--teal2);max-width:230px;line-height:1.25}
+.track .combo b{color:var(--brick);font-size:1.25em}
+.bottom{display:flex;gap:14px;align-items:flex-end;height:31%}
+.youbox{width:15%;padding:10px 12px;text-align:center}
+.youbox h2{font-family:var(--display);font-size:clamp(16px,1.7vw,24px)}
+.steam{font-size:clamp(17px,1.9vw,27px);letter-spacing:3px;color:var(--teal)}
+.hand{flex:1;display:flex;justify-content:center;align-items:flex-end;gap:1.4%;height:100%;padding-bottom:4px}
+.actions{width:19%;display:flex;flex-direction:column;gap:8px}
+.actions .row{display:flex;gap:8px}.actions .row button{flex:1}
+#depart{font-size:clamp(24px,2.8vw,40px);padding:14px 8px}
+.preview{font-weight:900;text-align:center;font-size:clamp(12px,1.2vw,17px);min-height:22px}
+.preview .win{color:var(--teal)} .preview .lose{color:var(--brick)}
+.logline{position:absolute;left:1.6%;bottom:.7%;font-weight:800;font-size:clamp(11px,1.05vw,15px);
+  background:rgba(33,29,22,.82);color:#ffe9a8;border-radius:8px;padding:4px 12px;max-width:62%}
+.roundtag{position:absolute;right:1.6%;top:.8%;font-weight:900;letter-spacing:2px;font-size:13px;
+  background:var(--ink);color:var(--cream);border-radius:8px;padding:4px 12px}
+.shake{animation:shake .45s ease}
+@keyframes shake{20%{transform:translateX(-9px)}45%{transform:translateX(8px)}70%{transform:translateX(-5px)}}
+.flashred{animation:flashRed .6s ease}
+@keyframes flashRed{30%{background:#ffb3a0}}
